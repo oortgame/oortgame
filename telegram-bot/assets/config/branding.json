@@ -1,0 +1,32 @@
+{
+    "name": "AI Contributor Micro Tasks",
+    "shortName": "Micro Tasks",
+    "tagline": "Earn by Contributing to AI",
+    "description": "A lightweight data collection and user acquisition layer supporting OORT's high-precision RLHF services and DataHub ecosystem",
+    "colors": {
+        "primary": "#4A90E2",
+        "secondary": "#50C878",
+        "accent": "#FFD700",
+        "error": "#E74C3C",
+        "success": "#2ECC71",
+        "warning": "#F39C12",
+        "info": "#3498DB"
+    },
+    "contact": {
+        "support": "@support",
+        "website": "https://oortech.com",
+        "email": "support@oortech.com",
+        "datahub": "https://datahub.oortech.com"
+    },
+    "social": {
+        "telegram_group": "@microtasks_community",
+        "twitter": "@oortech",
+        "discord": ""
+    },
+    "assets": {
+        "logo": "assets/logos/logo.png",
+        "logo_small": "assets/logos/logo-small.png",
+        "logo_icon": "assets/logos/logo-icon.png",
+        "welcome_image": "assets/images/welcome.png"
+    }
+}
